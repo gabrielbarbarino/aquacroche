@@ -1,0 +1,2 @@
+window.PRODUTOS = [];
+window.DEPOIMENTOS = [];

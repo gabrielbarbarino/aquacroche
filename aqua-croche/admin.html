@@ -1,0 +1,13 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="img/simbolo.png"><link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Libre+Baskerville&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/style.css?v=9"><title>Painel Aqua Crochê</title></head><body>
+<form class="login" id="login"><img src="img/nome.png" alt="Aqua Crochê"><label>Senha do painel<input type="password" id="senha" inputmode="numeric" autocomplete="current-password" required></label><p id="erro" role="alert" hidden>Senha incorreta. Tente de novo.</p><button class="btn">Entrar</button><a href="index.html">Voltar para a loja</a></form>
+<main class="wrap painel" hidden>
+<header><img src="img/nome.png" alt="Aqua Crochê"><a class="btn vazio" href="index.html">Ver a loja</a></header>
+<h1>Painel da loja</h1><p class="aviso">As alterações ficam neste navegador. Para os clientes verem, baixe o arquivo e substitua js/produtos.js no site.</p>
+<div class="barra"><div class="abas"><button data-aba="pecas">Peças</button><button data-aba="clientes">Clientes</button></div><button class="btn" id="novo"></button></div>
+<div class="grade" id="lista"></div>
+<div class="botoes"><button class="btn" id="baixar">Baixar produtos.js</button><button class="btn vazio" id="descartar">Descartar alterações</button></div>
+</main>
+<dialog id="modal"><form id="form"><h2 id="titulo"></h2><div id="campos"></div>
+<label>Foto<input name="arquivo" type="file" accept="image/*"></label><p><b>Como vai ficar na loja</b></p><div id="previa-card"></div>
+<button class="btn">Salvar</button> <button class="btn vazio" type="button" onclick="modal.close()">Cancelar</button></form></dialog>
+<script src="js/config.js?v=9"></script><script src="js/produtos.js?v=9"></script><script src="js/dados.js?v=9"></script><script src="js/login.js?v=9"></script><script src="js/admin.js?v=9"></script></body></html>
